@@ -1,5 +1,8 @@
 # docqa — grounded document Q&A
 
+[![CI](https://github.com/VyshnaviMoparthi/rag-document-qa/actions/workflows/ci.yml/badge.svg)](https://github.com/VyshnaviMoparthi/rag-document-qa/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/VyshnaviMoparthi/rag-document-qa/actions/workflows/codeql.yml/badge.svg)](https://github.com/VyshnaviMoparthi/rag-document-qa/actions/workflows/codeql.yml)
+
 A production-grade **retrieval-augmented generation (RAG)** service. Upload documents, ask
 questions in plain English, and get short answers where **every sentence cites its source**.
 If the documents don't contain the answer, it says so instead of guessing.
@@ -190,6 +193,10 @@ tests/            unit, integration and API tests
 - The index lives in memory and on local disk, which suits one replica. For more, move it
   to pgvector or a vector database behind the same store interface.
 - Next: a cross-encoder reranker stage, streaming answers, and per-tenant indexes.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the branch, pull request and release workflow.
 
 ## License
 
