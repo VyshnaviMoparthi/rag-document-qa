@@ -13,7 +13,7 @@ authors = [{ name = "Vyshnavi Moparthi" }]
 dependencies = [
     "fastapi>=0.110",
     "uvicorn[standard]>=0.29",
-    "python-multipart>=0.0.9",
+    "python-multipart>=0.0.34",
     "pydantic>=2.6",
     "numpy>=1.26",
     "httpx>=0.27",
