@@ -12,7 +12,7 @@ license = { text = "MIT" }
 authors = [{ name = "Vyshnavi Moparthi" }]
 dependencies = [
     "fastapi>=0.110",
-    "uvicorn[standard]>=0.29",
+    "uvicorn[standard]>=0.56.0",
     "python-multipart>=0.0.9",
     "pydantic>=2.6",
     "numpy>=1.26",
