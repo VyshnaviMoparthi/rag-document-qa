@@ -1,0 +1,20 @@
+{"question": "How long does express delivery take?", "sources": ["shipping-policy.md"], "expected_keywords": ["1 to 2 business days"]}
+{"question": "What is the minimum order amount for free shipping?", "sources": ["shipping-policy.md"], "expected_keywords": ["$150"]}
+{"question": "Which countries do you ship to outside the US?", "sources": ["shipping-policy.md"], "expected_keywords": ["Canada", "Mexico"]}
+{"question": "Can I get my shipping fee back if my package is late?", "sources": ["shipping-policy.md"], "expected_keywords": ["2 business days"]}
+{"question": "How many days do I have to return an item?", "sources": ["returns-and-refunds.md"], "expected_keywords": ["30 days"]}
+{"question": "How quickly are refunds paid?", "sources": ["returns-and-refunds.md"], "expected_keywords": ["5 business days"]}
+{"question": "What should I do if my item arrived damaged?", "sources": ["returns-and-refunds.md"], "expected_keywords": ["48 hours", "photos"]}
+{"question": "What is the forklift speed limit?", "sources": ["warehouse-safety.md"], "expected_keywords": ["5 miles per hour"]}
+{"question": "How often must forklift operators renew certification?", "sources": ["warehouse-safety.md"], "expected_keywords": ["3 years"]}
+{"question": "When do I need a team lift?", "sources": ["warehouse-safety.md"], "expected_keywords": ["50 pounds"]}
+{"question": "How many vacation days do full-time employees get?", "sources": ["time-off-policy.md"], "expected_keywords": ["15 days"]}
+{"question": "How many unused PTO days carry over?", "sources": ["time-off-policy.md"], "expected_keywords": ["5 unused days"]}
+{"question": "How long is paid parental leave?", "sources": ["time-off-policy.md"], "expected_keywords": ["12 weeks"]}
+{"question": "When do I need a doctor's note for sick leave?", "sources": ["time-off-policy.md"], "expected_keywords": ["3 consecutive days"]}
+{"question": "How long must passwords be?", "sources": ["it-security.md"], "expected_keywords": ["14 characters"]}
+{"question": "What do I do if my laptop is stolen?", "sources": ["it-security.md"], "expected_keywords": ["1 hour"]}
+{"question": "Can I upload customer data to ChatGPT or other public AI tools?", "sources": ["it-security.md"], "expected_keywords": ["public AI tools"]}
+{"question": "Who won the 2022 FIFA World Cup?", "sources": [], "expected_keywords": []}
+{"question": "What is the capital of Australia?", "sources": [], "expected_keywords": []}
+{"question": "What stock should I buy this year?", "sources": [], "expected_keywords": []}
