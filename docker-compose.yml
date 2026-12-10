@@ -1,0 +1,15 @@
+services:
+  api:
+    build: .
+    image: docqa:local
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - docqa-index:/var/lib/docqa
+    restart: unless-stopped
+
+volumes:
+  docqa-index:
