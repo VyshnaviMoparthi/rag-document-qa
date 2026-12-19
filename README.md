@@ -3,7 +3,7 @@
 [![CI](https://github.com/VyshnaviMoparthi/rag-document-qa/actions/workflows/ci.yml/badge.svg)](https://github.com/VyshnaviMoparthi/rag-document-qa/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/VyshnaviMoparthi/rag-document-qa/actions/workflows/codeql.yml/badge.svg)](https://github.com/VyshnaviMoparthi/rag-document-qa/actions/workflows/codeql.yml)
 
-A production-grade **retrieval-augmented generation (RAG)** service. Upload documents, ask
+A production-style **retrieval-augmented generation (RAG)** service. Upload documents, ask
 questions in plain English, and get short answers where **every sentence cites its source**.
 If the documents don't contain the answer, it says so instead of guessing.
 
@@ -187,6 +187,10 @@ tests/            unit, integration and API tests
 
 ## Limitations and next steps
 
+This is a portfolio project, not something running in production. It hasn't had real users or real load.
+
+- The eval set is small (20 questions) and I wrote it myself against a fictional company's documents, so the
+  perfect scores above mostly show the pipeline works. They don't show how it does on someone else's documents.
 - The offline `HashingEmbedder` is lexical, so it misses pure synonyms (asking about
   "vacation" when the document says "paid time off"). Use `DOCQA_EMBEDDER=openai` for
   semantic search.

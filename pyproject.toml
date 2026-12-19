@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "docqa"
 version = "0.1.0"
-description = "Production-grade RAG service: hybrid retrieval, grounded answers with citations, guardrails and an evaluation quality gate."
+description = "Production-style RAG service: hybrid retrieval, grounded answers with citations, guardrails and an evaluation quality gate."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
